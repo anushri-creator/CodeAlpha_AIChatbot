@@ -1,0 +1,22 @@
+
+hello;hi;hey;good morning;good evening|Hello! Welcome to Nova. How can I help you today?
+
+what is your name;who are you;introduce yourself|I am Nova, a Java-based AI chatbot designed to answer frequently asked questions.
+
+what can you do;your features;help me|I can answer common questions, understand simple variations, and help you with basic information.
+
+what is java;explain java;java programming language|Java is a high-level, object-oriented programming language used to build desktop, web, mobile, and enterprise applications.
+
+what is oop;explain oop;object oriented programming|OOP stands for Object-Oriented Programming. Its four main principles are Encapsulation, Inheritance, Polymorphism, and Abstraction.
+
+what is nlp;explain nlp;natural language processing|NLP stands for Natural Language Processing. It helps computers process and understand human language.
+
+what is artificial intelligence;define ai;what is ai|Artificial Intelligence is a field of computer science that develops systems capable of performing tasks that normally require human intelligence.
+
+how are you;how are you doing|I am functioning properly and ready to help you!
+
+thank you;thanks;thank you so much|You're welcome! Let me know if you need anything else.
+
+bye;goodbye;see you later|Goodbye! Have a productive day. Come back whenever you need help.
+
+who developed you;who created you;your developer|I was developed as a Java chatbot project using rule-based NLP techniques.
